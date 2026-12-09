@@ -53,4 +53,4 @@ descriptive comparison in Figure 4.
 
 ## Author
 
-Prabhu Rangaraju. See `CITATION.md`.
+pchi1606. See `CITATION.md`.
